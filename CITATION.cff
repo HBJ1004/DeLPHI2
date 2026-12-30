@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below and this software release."
+title: "DeLPHI II: code and trained networks for fast asteroid spin-axis estimates"
+type: software
+version: "1.0.0"
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/HBJ1004/DeLPHI2"
+doi: "10.5281/zenodo.25784204"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25784204"
+    description: "Software version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25784206"
+    description: "Data record version 1.0.0 (observation tables and number inputs)"
+keywords:
+  - asteroids
+  - asteroid rotation
+  - lightcurve inversion
+  - neural networks
+  - survey photometry
+authors:
+  - family-names: Jo
+    given-names: Hangbin
+    orcid: "https://orcid.org/0009-0004-9591-8646"
+    affiliation: "Korea Astronomy and Space Science Institute"
+  - family-names: Ishiguro
+    given-names: Masateru
+    orcid: "https://orcid.org/0000-0002-7332-2479"
+    affiliation: "Seoul National University"
+  - family-names: Lee
+    given-names: Hee-jae
+    orcid: "https://orcid.org/0000-0002-6839-075X"
+    affiliation: "Korea Astronomy and Space Science Institute"
+preferred-citation:
+  type: article
+  title: "DeLPHI II: Fast Spin-Axis Estimates for Survey Asteroids, With or Without a Known Period"
+  status: in-preparation
+  authors:
+    - family-names: Jo
+      given-names: Hangbin
+    - family-names: Ishiguro
+      given-names: Masateru
+    - family-names: Lee
+      given-names: Hee-jae

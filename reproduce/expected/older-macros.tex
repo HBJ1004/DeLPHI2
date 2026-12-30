@@ -1,0 +1,98 @@
+% Used older definitions. Source paths are relative to the research tree, package or plan archive.
+% Recomputed entries use saved inputs, the packaged period weights and the search merge tolerance.
+% Constant marks a carried value with its original source, including fixed settings and reported summaries.
+\newcommand{\NewUniTestAllOneSixOneN}{161} % Recomputed: inputs/predictions/fink.json (all rows)
+\newcommand{\NewUniTestCohortsIndependentFourThreeNineGrRealisticN}{439} % Recomputed: inputs/predictions/lq.json (count primary rows)
+\newcommand{\NewUniValidationPilotSeedOneSevenMixThreeFiveTwoZeroFourZeroFiveGatesPShuffledMinusNoPeriodN}{904} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/gates.json#/gates/P/shuffled_minus_no_period/n
+\newcommand{\NewUniValidationPilotSeedOneSevenMixThreeFiveTwoZeroFourZeroFiveGatesPShuffledMinusNoPeriodMedian}{11.57} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/gates.json#/gates/P/shuffled_minus_no_period/median
+\newcommand{\NewUniValidationPilotSeedOneSevenMixThreeFiveTwoZeroFourZeroFiveGatesPBrightnessZeroedMinusNoPeriodN}{904} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/gates.json#/gates/P/brightness_zeroed_minus_no_period/n
+\newcommand{\NewUniValidationPilotSeedOneSevenMixThreeFiveTwoZeroFourZeroFiveGatesPBrightnessZeroedMinusNoPeriodMedian}{2.29} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/gates.json#/gates/P/brightness_zeroed_minus_no_period/median
+\newcommand{\PerDevCandidateN}{8} % Constant: data/period-arm-20261112-01/holdout/manifest.json#/config/candidates
+\newcommand{\PerDevFeatureN}{16} % Recomputed: data/period-arm-20261112-01/v31/reliability/model.json#/features (length)
+\newcommand{\PerDevFoldN}{5} % Recomputed: data/period-arm-20261112-01/v31/reliability/model.json#/fold_models (length)
+\newcommand{\PerHoldN}{1{,}263} % Recomputed: inputs/older.json#/rich_splits (sum members)
+\newcommand{\PerHoldMissingN}{3} % Recomputed: inputs/older.json#/rich_splits (sum missing)
+\newcommand{\PerHoldRichFiveWrong}{15.9} % Recomputed: inputs/older.json#/rich_splits (100 x total wrong / total labelled trusted)
+\newcommand{\CarryStartsThreeOne}{31} % Constant: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/31
+\newcommand{\CarryFitsThreeOne}{31} % Constant: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/31 (sum of levels from 31 through this grid)
+\newcommand{\CarryChangedThreeOnePct}{11.50} % Recomputed: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/31/to_next (100 x changed / n)
+\newcommand{\CarryStartsNineOne}{91} % Constant: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/91
+\newcommand{\CarryFitsNineOne}{122} % Recomputed: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/91 (sum of levels from 31 through this grid)
+\newcommand{\CarryChangedNineOnePct}{4.83} % Recomputed: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/91/to_next (100 x changed / n)
+\newcommand{\CarryStartsTwoSevenOne}{271} % Constant: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/271
+\newcommand{\CarryFitsTwoSevenOne}{393} % Recomputed: data/paper2-carry-convergence-20261118-01/convergence.json#/levels/271 (sum of levels from 31 through this grid)
+\newcommand{\BenchGridMinHours}{2} % Constant: data/inversion-bench-20261125-01/protocol.json#/grid (lower limit)
+\newcommand{\BenchGridMaxHours}{10{,}000} % Constant: data/inversion-bench-20261125-01/protocol.json#/grid (upper limit)
+\newcommand{\BenchScreenMaxHours}{360} % Constant: data/bench-same-range-20261208-01/results.json#/summary/screen_limit_hours
+\newcommand{\BenchZtfOnlySpeed}{3.74} % Constant: data/inversion-bench-20261127-02/bench-v3/results.json#/regimes/thin/S_over_N/value
+\newcommand{\BenchZtfOnlySpeedLow}{2.10} % Constant: data/inversion-bench-20261127-02/bench-v3/results.json#/regimes/thin/S_over_N/ci95/0
+\newcommand{\BenchZtfOnlySpeedHigh}{9.18} % Constant: data/inversion-bench-20261127-02/bench-v3/results.json#/regimes/thin/S_over_N/ci95/1
+\newcommand{\BenchGridStepTolerance}{1} % Constant: data/review-fixes-20261130-01/speed-sensitivity/results.json#/scenarios/Exact within one grid step
+\newcommand{\BenchFirstPickLimit}{3} % Recomputed: data/inversion-bench-20261129-01/bench-v4/records/rich-*-*lean.json#/stages/0/picks; largest saved list
+\newcommand{\BenchExpandedPickLimit}{10} % Recomputed: data/inversion-bench-20261129-01/bench-v4/records/rich-*-*lean.json#/stages/1/picks; largest saved list
+\newcommand{\BenchNetworkPickLimit}{5} % Constant: source-quality-ladder/repro/quality_ladder/bench_v3.py:128#distinct_picks (network limit)
+\newcommand{\BenchMinRivals}{3} % Constant: data/inversion-bench-20261127-02/bench-v3/protocol.json#/acceptance (minimum distinct rivals)
+\newcommand{\BenchCutoffNumerator}{2} % Constant: data/inversion-bench-20261125-01/bench-v2/protocol.json#/frozen_design_and_predictions
+\newcommand{\BenchExactTolerancePct}{1} % Constant: data/inversion-bench-20261125-01/bench-v2/protocol.json#/frozen_design_and_predictions
+\newcommand{\BenchEligibleBeforeCarryCut}{78} % Recomputed: data/review-fixes-20261130-01/speed-sensitivity/results.json#/no_carry_axis (length) + data/inversion-bench-20261129-01/bench-v4/results.json#/views
+\newcommand{\BenchSharedEpochsN}{65} % Constant: archive/p2-period-net-legit.md:50#Findings/shared_epochs
+\newcommand{\MinObsDefault}{20} % Constant: data/survey-training-20261010-01/protocol.json#/preparation/minimum_before_clipping/default
+\newcommand{\MinObsGaia}{10} % Constant: data/survey-training-20261010-01/protocol.json#/preparation/minimum_before_clipping/Gaia_G
+\newcommand{\ClipMAD}{3} % Constant: data/survey-training-20261010-01/protocol.json#/preparation/clipping
+\newcommand{\GroupGapDays}{30} % Constant: data/survey-training-20261010-01/protocol.json#/preparation/grouped/adjacent_gap_days
+\newcommand{\RatioLimit}{1.5} % Constant: data/survey-training-20261010-01/protocol.json#/eligibility/rms_ratio_max
+\newcommand{\CandidateSeparation}{15} % Constant: data/survey-training-20261010-01/protocol.json#/evaluation/separation_deg
+\newcommand{\InvIterationCap}{1000} % Constant: data/paper2-seeded-inversion-20261018-01/protocol.json#/solver_settings/iteration_cap
+\newcommand{\InvTimeout}{300} % Constant: data/paper2-seeded-inversion-20261018-01/protocol.json#/solver_settings/timeout_seconds_per_start
+\newcommand{\PhaseFitStarts}{18} % Recomputed: data/survey-training-20261010-01/protocol.json#/preparation/starts (product of lengths)
+\newcommand{\PeriodSearchMin}{2} % Constant: delphi2/search.py#PERIOD_MIN_HOURS
+\newcommand{\PeriodSearchMax}{100} % Constant: delphi2/search.py#PERIOD_MAX_HOURS
+\newcommand{\PeriodMergePct}{1} % Recomputed: delphi2/search.py#MERGE_RELATIVE_TOLERANCE x 100
+\newcommand{\SoftNumpyVersion}{2.1.3} % Constant: paper2/manuscript/macros-fixed.tex:100#SoftNumpyVersion
+\newcommand{\SoftScipyVersion}{1.14.1} % Constant: paper2/manuscript/macros-fixed.tex:101#SoftScipyVersion
+\newcommand{\SoftMatplotlibVersion}{3.11.1} % Constant: paper2/manuscript/macros-fixed.tex:102#SoftMatplotlibVersion
+\newcommand{\SoftTorchVersion}{2.5.1} % Constant: paper2/manuscript/macros-fixed.tex:103#SoftTorchVersion
+\newcommand{\SoftAstropyVersion}{7.0.0} % Constant: paper2/manuscript/macros-fixed.tex:104#SoftAstropyVersion
+\newcommand{\SoftHealpixVersion}{1.1.2} % Constant: paper2/manuscript/macros-fixed.tex:105#SoftHealpixVersion
+\newcommand{\LSSTMedianDetections}{160} % Constant: paper2/manuscript/macros-fixed.tex:115#LSSTMedianDetections (2025AJ....170...99K, non-u MBA median)
+\newcommand{\EligMinSeries}{two} % Constant: data/survey-training-20261010-01/protocol.json#/eligibility/minimum_series
+\newcommand{\InvToleranceTight}{\ensuremath{10^{-5}}} % Constant: data/paper2-nodh-inversion-20261019-01/protocol.json#/solver_settings/convergence_tolerance
+\newcommand{\PerTolPct}{1} % Constant: source-quality-ladder/repro/quality_ladder/reanalysis.py:495#period2
+\newcommand{\PeriodFreqMin}{0.12} % Constant: source-quality-ladder/repro/period_search/search.py:89#grid (lower bound)
+\newcommand{\PeriodFreqMax}{12} % Constant: source-quality-ladder/repro/period_search/search.py:89#grid (upper bound)
+\newcommand{\PeriodStepMax}{0.01} % Constant: source-quality-ladder/repro/period_search/search.py:88#grid (step cap)
+\newcommand{\PeriodStepFactor}{30} % Constant: source-quality-ladder/repro/period_search/search.py:86-88#grid (5 x harmonics)
+\newcommand{\PeriodMinGroupPoints}{15} % Constant: source-quality-ladder/repro/period_search/search.py:47#observing_groups
+\newcommand{\PeriodWindowDays}{30} % Constant: source-quality-ladder/repro/period_search/search.py:50#sparse_observing_groups.window_days
+\newcommand{\UniMixRichPeriod}{35} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/complete.json#/binding/mix/0
+\newcommand{\UniMixThinPeriod}{20} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/complete.json#/binding/mix/1
+\newcommand{\UniMixThinNoPeriod}{40} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/complete.json#/binding/mix/2
+\newcommand{\UniMixRichNoPeriod}{5} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/complete.json#/binding/mix/3
+\newcommand{\UniConfidence}{95} % Constant: data/paper2-unified-20261113-01/test/protocol.json#/rules/statistics
+\newcommand{\UniFailureDeg}{90} % Constant: data/paper2-unified-20261113-01/test/protocol.json#/rules/mandatory
+\newcommand{\UniTailDeg}{45} % Constant: source-quality-ladder/repro/quality_ladder/unified_baseline.py:60#tail45_share
+\newcommand{\UniValidationShuffleCI}{\ensuremath{10.10} to \ensuremath{13.47}} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/gates.json#/gates/P/shuffled_minus_no_period/median_ci
+\newcommand{\UniValidationBrightnessCI}{\ensuremath{1.60} to \ensuremath{3.20}} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/gates.json#/gates/P/brightness_zeroed_minus_no_period/median_ci
+\newcommand{\UniRankWeight}{0.25} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/training.json#/config/rank_loss_weight
+\newcommand{\UniUniformNegatives}{48} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/training.json#/config/uniform_negatives
+\newcommand{\UniHardNegatives}{16} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/training.json#/config/hard_negatives
+\newcommand{\UniHardMax}{45} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/training.json#/config/hard_negative_max_deg
+\newcommand{\UniNegativeExclusion}{10} % Constant: data/paper2-unified-20261113-01/pilot-seed17-mix35-20-40-5/training.json#/config/negative_exclusion_deg
+\newcommand{\UniMagnitudeCoefficient}{0.4} % Constant: source-quality-ladder/repro/survey_combined/preparation.py:188#flux conversion
+\newcommand{\UniDaysPerYear}{365.25} % Constant: source-quality-ladder/repro/quality_ladder/unified_baseline.py:310#season_columns (time divisor)
+\newcommand{\UniPeriodPresent}{1} % Constant: source-quality-ladder/repro/quality_ladder/unified_baseline.py:310#season_columns (period_available true)
+\newcommand{\UniPeriodMissing}{0} % Constant: source-quality-ladder/repro/quality_ladder/unified_baseline.py:310#season_columns (period_available false)
+\newcommand{\UniMinimumSeasonObservations}{two} % Constant: data/survey-training-20261010-01/protocol.json#/preparation/grouped/minimum_observations
+\newcommand{\UniCarrySuccessFlag}{0} % Constant: source-quality-ladder/repro/quality_ladder/fink_matched.py:285#carry_axis (fit flag)
+\newcommand{\PerHoldDenseN}{133} % Recomputed: inputs/older.json#/dense (count rows)
+\newcommand{\PerHoldDenseMatchedN}{23} % Recomputed: inputs/older.json#/dense (count matched)
+\newcommand{\WhyEncoderInputs}{15} % Recomputed: delphi2/weights/corrected_net.pt#/state/embed.0.weight
+\newcommand{\WhyEncoderFirstWidth}{320} % Recomputed: delphi2/weights/corrected_net.pt#/state/embed.0.weight
+\newcommand{\WhyEncoderSecondWidth}{320} % Recomputed: delphi2/weights/corrected_net.pt#/state/embed.2.weight
+\newcommand{\WhyEmbeddingSize}{16} % Recomputed: delphi2/weights/corrected_net.pt#/state/embed.4.weight
+\newcommand{\WhyPooledFeatures}{128} % Recomputed: delphi2/weights/corrected_net.pt#/state/cell.0.weight
+\newcommand{\WhyCellHiddenWidth}{32} % Recomputed: delphi2/weights/corrected_net.pt#/state/cell.0.weight
+\newcommand{\WhyCellOutputWidth}{1} % Recomputed: delphi2/weights/corrected_net.pt#/state/cell.2.weight
+\newcommand{\WhySmoothingWidth}{5} % Recomputed: delphi2/weights/corrected_net.pt#/state/neighbours.weight
+\newcommand{\WhyNetworkHarmonics}{4} % Recomputed: delphi2/weights/corrected_net.pt#/state/cell.0.weight; input width divided by twice the embedding size
+\newcommand{\WhyTrialPoles}{6} % Recomputed: data/inversion-bench-20261125-01/inputs/rich/12667/starts.json#/E (length)

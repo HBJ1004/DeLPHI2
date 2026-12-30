@@ -1,0 +1,22 @@
+{
+  "status": "unusable_input",
+  "reason": "No series with at least 20 rows",
+  "periods_hours": [],
+  "preparation": {
+    "counts": {
+      "input": {
+        "ZTF_r": 6
+      },
+      "after_transits": {
+        "ZTF_r": 6
+      },
+      "after_m1": {}
+    },
+    "shifts": {},
+    "phase_parameters": null,
+    "iterations": 0,
+    "clip_capped": false,
+    "flux_reference_magnitude": null,
+    "failure_reason": "No series with at least 20 rows"
+  }
+}

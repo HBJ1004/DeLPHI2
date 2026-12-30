@@ -1,0 +1,75 @@
+file:line,value,result,source,calculation
+paper2/manuscript/sec2-data.tex:11,0.01,ZTF precision (mag),data/paper2-indep-carry-20261109-01/RESULTS.md:12#AstDyS/MPC rounding,Carried constant
+paper2/manuscript/sec2-data.tex:24,937,confirmation in train,data/calib-s-20261201-01/m-test/results.json#/confirm/sample_ids intersect data/calib-s-20261201-01/b2/tokens/tokens-protocol.json#/train_ids,inputs/typed.json#/confirmation_split: count T
+paper2/manuscript/sec2-data.tex:24,52,confirmation in validation,data/calib-s-20261201-01/m-test/results.json#/confirm/sample_ids intersect data/calib-s-20261201-01/b2/tokens/tokens-protocol.json#/validation_ids,inputs/typed.json#/confirmation_split: count V
+paper2/manuscript/sec2-data.tex:34,2,ZTF-linked HQ,data/calib-s-20261201-01/b4/unified/protocol.json#/cohorts/fink158/gr/ids minus data/calib-s-20261201-01/b4/loso/protocol.json#/cohorts/fink156/gr/ids,inputs/typed.json#/fink_membership: count false
+paper2/manuscript/sec2-data.tex:37,10,Gaia latitude floor (deg),data/calib-s-20261201-01/b4/unified/RESULTS.md:185#absolute latitude,Carried constant
+paper2/manuscript/sec2-data.tex:41,0,test objects in pole training,audit-1225/B.out:249-259#Roster intersections (training column),Carried constant
+paper2/manuscript/sec2-data.tex:63,150,primary LQ point threshold,source-quality-ladder/repro/quality_ladder/calib_b2_external.py:28#FLOORS lq439,Sourced setting
+paper2/manuscript/sec2-data.tex:63,100,extended LQ point threshold,source-quality-ladder/repro/quality_ladder/calib_b2_external.py:28#FLOORS lq1113,Sourced setting
+paper2/manuscript/sec3-model.tex:33,2,maxima at reference,paper2/figures/fig-period-search.png#panel b (P fold),Carried constant
+paper2/manuscript/sec3-model.tex:33,1,maxima at half,paper2/figures/fig-period-search.png#panel b (P/2 fold),Carried constant
+paper2/manuscript/sec3-model.tex:33,4,maxima at double,paper2/figures/fig-period-search.png#panel b (2P fold),Carried constant
+paper2/manuscript/sec3-model.tex:38,1,example reference rank,"data/calib-s-20261201-01/b5/picker/d1c.json#/rows[rich,1950] network picks, step and reference period",inputs/typed.json#/example: first pick within one frequency step of 24 divided by the period in hours
+paper2/manuscript/sec4-training.tex:25,30,survey epochs min,data/calib-s-20261201-01/b3/M2p/survey/seed*/complete.json#/epochs_completed,inputs/typed.json#/epochs/survey: min over seeds
+paper2/manuscript/sec4-training.tex:25,40,survey epochs max,data/calib-s-20261201-01/b3/M2p/survey/seed*/complete.json#/epochs_completed,inputs/typed.json#/epochs/survey: max over seeds
+paper2/manuscript/sec4-training.tex:26,20,fine-tuning epochs,data/calib-s-20261201-01/b3/M2p/train/seed*/complete.json#/epochs_completed,inputs/typed.json#/epochs/train: common count across seeds
+paper2/manuscript/sec4-training.tex:27,12,full_sim epochs,data/calib-s-20261201-01/b5/parent/training.json#/full_sim/epochs,inputs/typed.json#/epochs/full_sim: count epoch times
+paper2/manuscript/sec4-training.tex:28,8,full_fine epochs,data/calib-s-20261201-01/b5/parent/training.json#/full_fine/epochs,inputs/typed.json#/epochs/full_fine: count epoch times
+paper2/manuscript/sec4-training.tex:29,2,ranking epochs,data/calib-s-20261201-01/b5/picker/d1b.json#/training/mean_loss,inputs/typed.json#/epochs/picker: count epoch losses
+paper2/manuscript/sec4-training.tex:39,51,inversion per fold min,data/calib-s-20261201-01/b2/cv/folds.json#/folds/*/train_ids intersect data/calib-s-20261201-01/b5/rosters/manifest.json#/keys/b6/inversion,inputs/typed.json#/inversion_training: min of fold sizes
+paper2/manuscript/sec4-training.tex:39,56,inversion per fold max,data/calib-s-20261201-01/b2/cv/folds.json#/folds/*/train_ids intersect data/calib-s-20261201-01/b5/rosters/manifest.json#/keys/b6/inversion,inputs/typed.json#/inversion_training: max of fold sizes
+paper2/manuscript/sec4-training.tex:42,0.3,parent selection gain (deg),source-quality-ladder/repro/quality_ladder/validation_choice.py:80,Sourced setting
+paper2/manuscript/sec4-training.tex:50,0.3,agreement mean tolerance (deg),p2-corrected-pretrain-check.md:55#Analysis choices,Sourced setting
+paper2/manuscript/sec4-training.tex:50,1,agreement interval tolerance (+/- deg),p2-corrected-pretrain-check.md:55#Analysis choices,Sourced setting
+paper2/manuscript/sec5-results.tex:10,36,shared validation,"data/calib-s-20261201-01/b5/rosters/manifest.json#/keys/d1b/{rich,thin}/number",inputs/typed.json#/validation_rich intersect validation_thin: count shared anonymous indices
+paper2/manuscript/sec5-results.tex:12,156,reused ZTF,data/calib-s-20261201-01/b5/rosters/manifest.json#/keys/d1b/thin/number and screen_budget/thin,inputs/typed.json#/validation_thin intersect budget_thin: count shared anonymous indices
+paper2/manuscript/sec5-results.tex:44,1,minimum replaced grid points,"data/m2p-rerun-20261209-01/b4/predictions.json#/fink/gr/arms/network/{known,no-period}/{grid_indices,scores}",inputs/typed.json#/shared_grid_ranks: three minus largest shared set
+paper2/manuscript/sec5-results.tex:45,1,rank swaps,"data/m2p-rerun-20261209-01/b4/predictions.json#/fink/gr/arms/network/{known,no-period}/{grid_indices,scores}",inputs/typed.json#/shared_grid_ranks: count nonascending permutations of shared points in score order
+paper2/manuscript/sec5-results.tex:45,2,shared points in swap,"data/m2p-rerun-20261209-01/b4/predictions.json#/fink/gr/arms/network/{known,no-period}/{grid_indices,scores}",inputs/typed.json#/shared_grid_ranks: length of the reversed permutation
+paper2/manuscript/sec5-results.tex:47,0,change in excess error (deg),"data/m2p-rerun-20261209-01/b4/scores.json#/rows/{fink158,independent439}/gr/unified","inputs/predictions/{fink,lq}.json: median of known minus no-period (top minus closest of three) on each full primary sample including failures"
+paper2/manuscript/sec5-results.tex:81,2,ZTF-linked HQ,data/calib-s-20261201-01/b4/unified/protocol.json#/cohorts/fink158/gr/ids minus data/calib-s-20261201-01/b4/loso/protocol.json#/cohorts/fink156/gr/ids,inputs/typed.json#/fink_membership: count false
+paper2/manuscript/sec6-discussion.tex:69,0,corrected lower bound,data/audit-fixes-20261229-01/atlas-scores.json#/corrected/ATLAS-years-3/paired/ATLAS-cap-2/median_ci/0,Carried constant
+paper2/manuscript/sec6-discussion.tex:121,1.54,fine grid (%),data/calib-s-20261201-01/b6/records/rich-*-S.json#/search/trials and data/calib-s-20261201-01/b6/inputs/rich-*.npz#freq,"inputs/typed.json#/grid: median of 100 * trials / size (frequency count), two decimals"
+paper2/manuscript/sec6-discussion.tex:129,337.5,screen min (h),data/calib-s-20261201-01/b5/screens/bic/rich_validation/mpc_*.npz#endpoints[0] for data/calib-s-20261201-01/b5/rosters/manifest.json#/keys/b6/inversion,"inputs/typed.json#/grid: min of 24 / endpoint, one decimal"
+paper2/manuscript/sec6-discussion.tex:129,359.9,screen max (h),data/calib-s-20261201-01/b5/screens/bic/rich_validation/mpc_*.npz#endpoints[0] for data/calib-s-20261201-01/b5/rosters/manifest.json#/keys/b6/inversion,"inputs/typed.json#/grid: max of 24 / endpoint, one decimal"
+paper2/manuscript/sec6-discussion.tex:130,0,accepted above limit,data/calib-s-20261201-01/b6/records/rich-*-N-lean.json#/stages/-1/period_hours,inputs/typed.json#/grid: count accepted period > inputs/older.json#/screen_limit_hours
+paper2/manuscript/sec6-discussion.tex:132,16428,proxy object,data/bench-same-range-20261208-01/results.json#/summary/proxy/0,Carried constant
+paper2/manuscript/sec6-discussion.tex:132,2,approximate period ratio,data/calib-s-20261201-01/b6/records/rich-16428-N-lean.json#/stages/-1/period_hours divided by data/bench-same-range-20261208-01/results.json#/rows[16428]/period_hours,Carried constant
+paper2/manuscript/sec6-discussion.tex:133,2,missing combined times,data/bench-same-range-20261208-01/results.json#/summary/filled (length),Carried constant
+paper2/manuscript/sec6-discussion.tex:133,0,low time fill (s),data/bench-same-range-20261208-01/results.json#/summary/low_fill_cpu_s,Carried constant
+paper2/manuscript/sec6-discussion.tex:158,30,radius with unresolved mean (deg),data/m2p-rerun-20261209-01/seeding/scores.json#/sweep/*/accuracy/mean_ci,inputs/typed.json#/sweep: only radius with a mean interval containing zero
+paper2/manuscript/sec6-discussion.tex:215,260,ten-year simulation target,"source-quality-ladder/repro/quality_ladder/lsst_like.py:65,647",Sourced setting
+paper2/manuscript/sec6-discussion.tex:219,260,ten-year simulation target,"source-quality-ladder/repro/quality_ladder/lsst_like.py:65,647",Sourced setting
+paper2/manuscript/sec6-discussion.tex:244,5,unusable DR4,data/m2p-rerun-20261209-01/gaia-dr4/test/predictions.jsonl#A-dr4/arms/network/known/status,inputs/predictions/gaia-dr4.json: total minus dr4.usable count
+paper2/manuscript/sec7-summary.tex:7,0,accepted above limit,data/calib-s-20261201-01/b6/records/rich-*-N-lean.json#/stages/-1/period_hours,inputs/typed.json#/grid: count accepted period > inputs/older.json#/screen_limit_hours
+paper2/manuscript/appendices.tex:51,92,USNO input,"data/calib-s-20261201-01/b0-replay/{train,validation,inversion}.json#/counts/input/USNO_V for unique data/calib-s-20261201-01/m-test/results.json#/confirm/sample_ids","inputs/typed.json#/usno: count pairs (input, after_m1) with input > 0"
+paper2/manuscript/appendices.tex:51,61,USNO after_m1,"data/calib-s-20261201-01/b0-replay/{train,validation,inversion}.json#/counts/after_m1/USNO_V for unique data/calib-s-20261201-01/m-test/results.json#/confirm/sample_ids",inputs/typed.json#/usno: count pairs with after_m1 > 0
+paper2/manuscript/appendices.tex:69,0,test objects in pole training,audit-1225/B.out:249-259#Roster intersections (training column),Carried constant
+paper2/manuscript/appendices.tex:77,1.5,fractional LQ flag,"data/audit-fixes-20261229-01/corrections.json#/lq_flags/{primary,extended}/flag_1_5",Carried constant
+paper2/manuscript/appendices.tex:116,168,dense recoveries,data/calib-s-20261201-01/b7/dense-damit/candidates.jsonl#baseline and revised candidates relative to DAMIT periods,"inputs/typed.json#/dense_ratios: count nonconflicting rows with a candidate/reference ratio in [0.99,1.01] for each method"
+paper2/manuscript/appendices.tex:117,657,conflicting dense reference,data/calib-s-20261201-01/b7/dense-damit/candidates.jsonl:92#identity (ref_conflict),Carried constant
+paper2/manuscript/appendices.tex:124,0.8660,dense cutoff,data/period-arm-20261112-01/v31/reliability/model.json#/thresholds/dense/5%,Sourced setting
+paper2/manuscript/appendices.tex:124,0.8734,rich cutoff,data/period-arm-20261112-01/v31/reliability/model.json#/thresholds/rich/5%,Sourced setting
+paper2/manuscript/appendices.tex:124,0.9041,thin cutoff,data/period-arm-20261112-01/v31/reliability/model.json#/thresholds/thin/5%,Sourced setting
+paper2/manuscript/appendices.tex:136,9,unmatched wrong,data/calib-s-20261201-01/b7/dense-holdout/evaluation/results.json#/calibration/unmatched/targets/5%/wrong,inputs/older.json#/dense: count trusted unmatched outcomes other than CORRECT and HALF
+paper2/manuscript/appendices.tex:136,48,unmatched trusted,data/calib-s-20261201-01/b7/dense-holdout/evaluation/results.json#/calibration/unmatched/targets/5%/trusted,inputs/older.json#/dense: count trusted unmatched rows
+paper2/manuscript/appendices.tex:211,18,accepted with alias,"data/calib-s-20261201-01/b6/records/rich-*-N-lean.json#/stages/-1/{accepted,candidates,cutoff}",inputs/typed.json#/grid: count accepted fits with minimum half/double family chi-square (alias_chi2) <= cutoff
+paper2/manuscript/appendices.tex:215,1,rejected after doubling,audit-1225/D.out:175#restricted search (54218),Carried constant
+paper2/manuscript/appendices.tex:215,54218,object rejected after doubling,audit-1225/D.out:175#restricted search,Carried constant
+paper2/manuscript/appendices.tex:222,0,accepted above limit,data/calib-s-20261201-01/b6/records/rich-*-N-lean.json#/stages/-1/period_hours,inputs/typed.json#/grid: count accepted period > inputs/older.json#/screen_limit_hours
+paper2/manuscript/appendices.tex:226,1,proxy count,data/bench-same-range-20261208-01/results.json#/summary/proxy (length),Carried constant
+paper2/manuscript/appendices.tex:226,0,low time fill (s),data/bench-same-range-20261208-01/results.json#/summary/low_fill_cpu_s,Carried constant
+paper2/manuscript/appendices.tex:226,2,missing combined times,data/bench-same-range-20261208-01/results.json#/summary/filled (length),Carried constant
+paper2/manuscript/appendices.tex:325,5,g only fits,data/calib-s-20261201-01/b0-replay/hq-ztf.json#/usable_series (hq-ztf158) joined to data/calib-s-20261201-01/b4/carry/headline-poles.jsonl#pole,inputs/typed.json#/successful_bands: count exactly g
+paper2/manuscript/appendices.tex:325,3,r only fits,data/calib-s-20261201-01/b0-replay/hq-ztf.json#/usable_series (hq-ztf158) joined to data/calib-s-20261201-01/b4/carry/headline-poles.jsonl#pole,inputs/typed.json#/successful_bands: count exactly r
+paper2/manuscript/appendices.tex:330,5506,LQ fit at evaluation limit,data/calib-s-20261201-01/b4/carry/headline-poles.jsonl#indep-mpc-5506/status=0,Carried constant
+paper2/manuscript/appendices.tex:330,60395,LQ fit at evaluation limit,data/calib-s-20261201-01/b4/carry/headline-poles.jsonl#indep-mpc-60395/status=0,Carried constant
+paper2/tables/tex/carry-starts.tex:11,600,distinct fits,"data/paper2-carry-convergence-20261118-01/convergence.json#/levels/{31,91}/to_next/n",inputs/older.json#/levels: common n at both comparisons
+paper2/tables/tex/period-holdout.tex:9,491,rich trusted,data/period-arm-20261112-01/holdout/evaluation/results.json#/cohorts/holdout_rich/targets/5%/trusted,inputs/older.json#/rich_splits: sum trusted
+paper2/tables/tex/period-holdout.tex:9,78,rich wrong,data/period-arm-20261112-01/holdout/evaluation/results.json#/cohorts/holdout_rich/targets/5%/wrong,inputs/older.json#/rich_splits: sum wrong
+paper2/tables/tex/period-holdout.tex:9,490,rich scored,data/period-arm-20261112-01/holdout/evaluation/results.json#/cohorts/holdout_rich/targets/5%/trusted - trusted_unlabelled,inputs/older.json#/rich_splits: sum trusted minus unlabelled
+paper2/tables/tex/period-holdout.tex:10,38,thin trusted,data/period-arm-20261112-01/holdout/predictions.jsonl#thin probabilities and evaluation/results.json#trusted_unlabelled,inputs/older.json#/thin/probabilities: count at or above inputs/typed.json#/thresholds/thin
+paper2/tables/tex/period-holdout.tex:10,9,thin wrong,data/period-arm-20261112-01/holdout/evaluation/results.json#/cohorts/holdout_thin/targets/5%/wrong,Carried constant
+paper2/tables/tex/period-holdout.tex:10,38,thin scored,data/period-arm-20261112-01/holdout/predictions.jsonl#thin probabilities and evaluation/results.json#trusted_unlabelled,inputs/older.json#/thin: trusted count minus trusted_unlabelled
+paper2/tables/tex/period-holdout.tex:14,1,rich unlabelled,data/period-arm-20261112-01/holdout/evaluation/results.json#/cohorts/holdout_rich/targets/5%/trusted_unlabelled,inputs/older.json#/rich_splits: sum trusted_unlabelled
